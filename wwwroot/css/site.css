@@ -18,7 +18,83 @@ html {
 }
 
 body {
-  margin-bottom: 60px;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('../antony-bec-nD9tEn63suc-unsplash.jpg');
+    background-size: cover;
+}
+
+#searchBox {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 800px;
+  min-height: 100px;
+  background: rgba(255,255,255,0.85);
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.1);
+  padding: 1rem;
+}
+
+#titleBox {
+    font-size: 4rem;
+    font-family: Georgia;
+    color: #958cfb;
+    margin-bottom: 1rem;
+    align-items: center;
+    width: 100%;
+    max-width: 380px;
+    min-height: 50px;
+    background: rgba(255,255,255,0.85);
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.1);
+    padding: 2rem;
+}
+
+#query,
+#searchButton,
+#timeButton,
+#feelinLuckyButton{
+    font-family: Georgia;
+    color: #958cfb;
+    font-size: 2rem;
+    margin: .5rem;
+}
+
+#query {
+  width: 30rem;
+  height: 2rem;
+  font-size: 2rem;
+  padding: 0.5rem 1rem;
+}
+
+#searchButton {
+  width: 12rem;
+  height: 3rem;
+  font-size: 2rem;
+}
+
+#searchResults {
+  background-color: white;
+  opacity: 0.9;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+  border-right: 600px;
+  visibility: hidden;
+}
+
+#time {
+    font-size: 2rem;
+    color: #958cfb;
+    font-family: 'Times New Roman';
+    visibility: hidden;
 }
 
 .form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {

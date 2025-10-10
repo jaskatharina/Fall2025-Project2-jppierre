@@ -2,14 +2,34 @@
 <html>
 <head>
     <meta charset="utf-8" />
-    <title>Treasure Finder 420</title>
+    <title>Flowerpicker</title>
+    <link rel="stylesheet" href="css/site.css" />
 </head>
 <body>
-    <header>Treasure Finder 420</header>
-    <label for="query">Query:</label>
-    <input type="text" id="query" name="query"/>
-    <script async src="https://cse.google.com/cse.js?cx=b5c159b6c8d6e4248">
-    </script>
-    <div class="gcse-search"></div>
+
+    <script async src="https://cse.google.com/cse.js?cx=8226fbb1864b74824"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs" crossorigin="anonymous"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.14.1/jquery-ui.min.js" integrity="sha384-SStJQoPipVtHHnIgUfDI+jTAbSyU+HMbhwt2XRRNpLIRFg9VguopT6Y4+cdOlkqg" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.14.1/themes/cupertino/jquery-ui.css" integrity="sha384-kd2utG72XC6Yik7hgg8+9xl7nbLJxXHs5YsPiF6nXoKtTCm6wYeg8FdwYHQtvoTL" crossorigin="anonymous">
+    
+    <div style="width:100%;display:flex;flex-direction:column;align-items:center;">
+        <div id="titleBox">
+            <header id="site_title">Flowerpicker</header>
+        </div>
+        <div id="searchBox">
+
+            <div id="searchBoxLine">
+                <input placeholder="Frolick in the fields of cyberspace!" id="query" name="query" />
+                <button id="searchButton" type="button" value="Search">Search</button>
+            </div>
+            <div id="belowBoxButtons">
+                <button id="timeButton" type="button" value="Time">Time</button>
+                <button id="feelinLuckyButton" type="button" value="Time">I'm Feeling Lucky</button>
+            </div>
+            <div id="searchResults"></div>
+            <div id="time"></div>
+        </div>
+    </div>  
+    <script src="js/site.js"></script>
 </body>
 </html>
